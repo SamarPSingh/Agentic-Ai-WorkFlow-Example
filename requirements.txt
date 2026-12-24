@@ -8,3 +8,4 @@ langchain-groq
 wikipedia
 arxiv == 2.2.0
 langgraph-cli[inmem]
+faiss-cpu
